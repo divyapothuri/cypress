@@ -1,0 +1,17 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    
+    "test": "npx cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^15.18.0",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  }
+}
