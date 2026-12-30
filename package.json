@@ -8,7 +8,7 @@
   "main": "index.js",
   "scripts": {
     
-    "test": "npx cypress run --browser chrome"
+    "test": "npx cypress run"
   },
   "devDependencies": {
     "cypress": "^15.18.0",
